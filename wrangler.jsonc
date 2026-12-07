@@ -1,0 +1,7 @@
+{
+  // Agente Sigilo: sitio estatico en Cloudflare Workers.
+  // Cada cambio que se sube a GitHub se publica solo.
+  "name": "agente-sigilo",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
